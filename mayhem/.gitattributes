@@ -1,0 +1,3 @@
+# Seeds are raw bytes: keep CRLF (HTTP requests, CRLF .srt) instead of upstream's eol=lf.
+*/testsuite/** -text
+*.dict -text
