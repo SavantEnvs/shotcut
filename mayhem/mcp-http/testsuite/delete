@@ -1,0 +1,4 @@
+DELETE /mcp?x=1 HTTP/1.0
+Host: localhost
+Mcp-Session-Id: abc
+

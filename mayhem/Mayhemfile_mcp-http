@@ -1,0 +1,9 @@
+project: savantenvs/shotcut
+target: mcp-http
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mcp-http/testsuite
+cmds:
+  - cmd: /mayhem/build/mayhem/fuzz_mcp_http
+    libfuzzer: true
+    timeout: 10

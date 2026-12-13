@@ -1,0 +1,7 @@
+POST /mcp HTTP/1.1
+Host: 127.0.0.1
+Content-Type: application/json
+Accept: application/json, text/event-stream
+Origin: http://localhost:3000\r\nContent-Length: 58
+
+{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}
